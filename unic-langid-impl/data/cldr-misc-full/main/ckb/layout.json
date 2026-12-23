@@ -2,9 +2,6 @@
   "main": {
     "ckb": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "ckb"
       },
       "layout": {

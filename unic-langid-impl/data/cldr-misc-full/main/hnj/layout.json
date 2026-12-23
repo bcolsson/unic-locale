@@ -2,9 +2,6 @@
   "main": {
     "hnj": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "hnj"
       },
       "layout": {

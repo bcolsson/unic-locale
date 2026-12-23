@@ -2,9 +2,6 @@
   "main": {
     "ken": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "ken"
       },
       "layout": {

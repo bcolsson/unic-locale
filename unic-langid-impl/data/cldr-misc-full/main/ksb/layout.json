@@ -2,9 +2,6 @@
   "main": {
     "ksb": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "ksb"
       },
       "layout": {

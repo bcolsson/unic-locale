@@ -2,9 +2,6 @@
   "main": {
     "lmo": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "lmo"
       },
       "layout": {

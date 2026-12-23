@@ -2,9 +2,6 @@
   "main": {
     "ia": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "ia"
       },
       "layout": {

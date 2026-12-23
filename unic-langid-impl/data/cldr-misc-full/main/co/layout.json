@@ -2,9 +2,6 @@
   "main": {
     "co": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "co"
       },
       "layout": {

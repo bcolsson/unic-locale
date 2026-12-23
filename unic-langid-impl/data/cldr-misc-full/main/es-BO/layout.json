@@ -2,9 +2,6 @@
   "main": {
     "es-BO": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "es",
         "territory": "BO"
       },

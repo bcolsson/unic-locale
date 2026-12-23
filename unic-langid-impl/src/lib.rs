@@ -441,6 +441,10 @@ impl LanguageIdentifier {
                         return CharacterDirection::LTR;
                     }
                 }
+                #[cfg(not(feature = "likelysubtags"))]
+                if self.language.as_str() == "kk" {
+                    return CharacterDirection::LTR;
+                }
                 CharacterDirection::RTL
             }
             _ => CharacterDirection::LTR,

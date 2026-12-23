@@ -2,9 +2,6 @@
   "main": {
     "om-KE": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "om",
         "territory": "KE"
       },

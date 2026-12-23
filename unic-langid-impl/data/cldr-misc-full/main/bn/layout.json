@@ -2,9 +2,6 @@
   "main": {
     "bn": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "bn"
       },
       "layout": {

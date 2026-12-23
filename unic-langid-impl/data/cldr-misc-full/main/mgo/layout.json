@@ -2,9 +2,6 @@
   "main": {
     "mgo": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "mgo"
       },
       "layout": {

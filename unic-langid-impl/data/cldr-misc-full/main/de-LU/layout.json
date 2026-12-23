@@ -2,9 +2,6 @@
   "main": {
     "de-LU": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "de",
         "territory": "LU"
       },
