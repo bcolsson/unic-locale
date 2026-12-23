@@ -2,9 +2,6 @@
   "main": {
     "ha-Arab": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "ha",
         "script": "Arab"
       },

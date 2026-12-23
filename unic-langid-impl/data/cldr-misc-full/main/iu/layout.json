@@ -2,9 +2,6 @@
   "main": {
     "iu": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "iu"
       },
       "layout": {

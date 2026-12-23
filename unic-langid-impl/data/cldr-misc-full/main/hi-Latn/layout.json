@@ -2,10 +2,7 @@
   "main": {
     "hi-Latn": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
-        "language": "en",
+        "language": "hi",
         "script": "Latn"
       },
       "layout": {

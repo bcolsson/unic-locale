@@ -2,9 +2,6 @@
   "main": {
     "saq": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "saq"
       },
       "layout": {

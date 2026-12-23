@@ -2,9 +2,6 @@
   "main": {
     "tg": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "tg"
       },
       "layout": {

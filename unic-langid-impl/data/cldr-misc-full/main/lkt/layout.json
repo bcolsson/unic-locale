@@ -2,9 +2,6 @@
   "main": {
     "lkt": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "lkt"
       },
       "layout": {

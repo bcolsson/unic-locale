@@ -2,9 +2,6 @@
   "main": {
     "pt-CV": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "pt",
         "territory": "CV"
       },

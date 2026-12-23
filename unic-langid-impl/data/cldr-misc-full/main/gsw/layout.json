@@ -2,9 +2,6 @@
   "main": {
     "gsw": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "gsw"
       },
       "layout": {

@@ -2,9 +2,6 @@
   "main": {
     "fa": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "fa"
       },
       "layout": {

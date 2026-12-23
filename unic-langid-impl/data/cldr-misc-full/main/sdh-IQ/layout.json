@@ -2,9 +2,6 @@
   "main": {
     "sdh-IQ": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "sdh",
         "territory": "IQ"
       },

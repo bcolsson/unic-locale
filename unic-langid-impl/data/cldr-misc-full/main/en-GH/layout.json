@@ -2,9 +2,6 @@
   "main": {
     "en-GH": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "en",
         "territory": "GH"
       },

@@ -2,9 +2,6 @@
   "main": {
     "ko-CN": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "ko",
         "territory": "CN"
       },

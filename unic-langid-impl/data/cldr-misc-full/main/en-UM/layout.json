@@ -2,9 +2,6 @@
   "main": {
     "en-UM": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "en",
         "territory": "UM"
       },

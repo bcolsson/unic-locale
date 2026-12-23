@@ -2,9 +2,6 @@
   "main": {
     "bho": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "bho"
       },
       "layout": {

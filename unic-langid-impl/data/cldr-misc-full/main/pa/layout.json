@@ -2,9 +2,6 @@
   "main": {
     "pa": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "pa"
       },
       "layout": {

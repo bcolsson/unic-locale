@@ -2,9 +2,6 @@
   "main": {
     "pt-MZ": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "pt",
         "territory": "MZ"
       },

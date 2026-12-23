@@ -2,9 +2,6 @@
   "main": {
     "kl": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "kl"
       },
       "layout": {

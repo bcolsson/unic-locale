@@ -2,9 +2,6 @@
   "main": {
     "kpe": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "kpe"
       },
       "layout": {

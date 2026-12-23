@@ -2,9 +2,6 @@
   "main": {
     "lg": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "lg"
       },
       "layout": {

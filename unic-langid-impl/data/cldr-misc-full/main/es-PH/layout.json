@@ -2,9 +2,6 @@
   "main": {
     "es-PH": {
       "identity": {
-        "version": {
-          "_cldrVersion": "44"
-        },
         "language": "es",
         "territory": "PH"
       },
