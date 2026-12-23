@@ -95,7 +95,7 @@ fn maximize_test() {
 
 #[test]
 fn version_works() {
-    assert_eq!(CLDR_VERSION, "44");
+    assert_eq!(CLDR_VERSION, "48");
 }
 
 #[test]
